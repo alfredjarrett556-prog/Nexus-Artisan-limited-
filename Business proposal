@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nexus Artisan - Project Submission Platform</title>
+
+<style>
+:root{
+    --brand-blue: #1167b1;
+    --brand-dark: #0b1f3a;
+    --accent: #f5f9ff;
+    --card-border: #d6e6fb;
+    --radius: 10px;
+}
+*{box-sizing:border-box;}
+body{margin:0;font-family:Arial,sans-serif;color:var(--brand-dark);background:linear-gradient(180deg,#f8fbff,#ffffff);}
+header{background:linear-gradient(90deg,var(--brand-blue),#0b79c1);color:white;padding:40px 20px;text-align:center;position:relative;}
+.brand{font-weight:700;font-size:32px;letter-spacing:0.5px;animation:typewriter 3s steps(25) 1;}
+.tag{margin-top:8px;font-size:18px;opacity:0.95;animation:fadeIn 2s ease forwards;}
+@keyframes typewriter{from{width:0;}to{width:100%;}}
+@keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
+nav{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;padding:12px 0;background:white;border-bottom:1px solid var(--card-border);position:sticky;top:0;z-index:40;}
+nav a{color:var(--brand-dark);text-decoration:none;font-weight:600;padding:8px 14px;border-radius:8px;transition:0.3s;}
+nav a:hover{background:var(--accent);}
+section{padding:40px 20px;max-width:1080px;margin:0 auto;}
+h2{font-size:28px;margin-bottom:20px;position:relative;animation:fadeIn 2s ease forwards;}
+.services,.portfolio,.team,.testimonials{display:grid;gap:15px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));}
+.box{background:white;padding:20px;border-radius:var(--radius);border:1px solid var(--card-border);box-shadow:0 2px 8px rgba(0,0,0,0.05);transition:0.3s;}
+.box:hover{transform:translateY(-4px);}
+form input,form textarea{width:100%;padding:12px;margin-top:8px;margin-bottom:15px;border-radius:6px;border:1px solid var(--card-border);}
+form button{background:var(--brand-blue);color:white;border:none;padding:14px;width:100%;font-size:18px;border-radius:8px;cursor:pointer;transition:0.3s;}
+form button:hover{background:#0b5c8a;}
+footer{background:var(--brand-dark);color:white;text-align:center;padding:20px;margin-top:30px;}
+.contact-buttons{display:flex;gap:10px;flex-wrap:wrap;}
+.contact-buttons a button{width:auto;padding:12px 20px;border:none;border-radius:6px;cursor:pointer;font-weight:600;transition:0.3s;}
+.contact-buttons a button:hover{opacity:0.8;}
+.whatsapp{background:#25D366;color:white;}
+.instagram{background:#C13584;color:white;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">Nexus Artisan</div>
+  <div class="tag">Professional Project Submission & Business Execution Platform</div>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#portfolio">Portfolio</a>
+  <a href="#submit">Submit Project</a>
+  <a href="#team">Team</a>
+  <a href="#testimonials">Testimonials</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Us</h2>
+  <p>Nexus Artisan is a professional business platform for submitting and executing projects. We handle corporate, creative, construction, and digital projects efficiently.</p>
+</section>
+
+<section id="services">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="box">Construction & Building Projects</div>
+    <div class="box">Branding & Graphic Design</div>
+    <div class="box">Business Identity & Printing</div>
+    <div class="box">Interior & Exterior Design</div>
+    <div class="box">Digital & Creative Projects</div>
+    <div class="box">Consultation & Project Planning</div>
+  </div>
+</section>
+
+<section id="portfolio">
+  <h2>Portfolio / Past Projects</h2>
+  <div class="portfolio">
+    <div class="box">Project Sample 1 (Image Placeholder)</div>
+    <div class="box">Project Sample 2 (Image Placeholder)</div>
+    <div class="box">Project Sample 3 (Image Placeholder)</div>
+  </div>
+</section>
+
+<section id="submit">
+  <h2>Submit Your Project</h2>
+  <!-- Google Sheets / Email fallback -->
+  <form id="projectForm">
+    <input type="text" name="name" placeholder="Full Name" required>
+    <input type="tel" name="phone" placeholder="Phone Number" required>
+    <input type="email" name="email" placeholder="Email">
+    <input type="text" name="projectType" placeholder="Project Type" required>
+    <textarea name="description" rows="5" placeholder="Project Description" required></textarea>
+    <button type="submit">Submit Project</button>
+  </form>
+  <p id="submitMsg" style="color:green; font-weight:bold;"></p>
+</section>
+
+<section id="team">
+  <h2>Leadership Team</h2>
+  <div class="team">
+    <div class="box"><strong>CEO:</strong> Victor Adeniyi Jarrett</div>
+    <div class="box"><strong>Manager:</strong> Temitope Olatilewa Jarrett</div>
+  </div>
+</section>
+
+<section id="testimonials">
+  <h2>Client Testimonials</h2>
+  <div class="testimonials">
+    <div class="box">“Very professional and reliable service.”</div>
+    <div class="box">“Delivered our project faster than expected!”</div>
+    <div class="box">“Excellent communication and results.”</div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p><strong>Phone:</strong> +234 (Add your number)</p>
+  <p><strong>Email:</strong> info@nexusartisan.com</p>
+  <div class="contact-buttons">
+    <a href="https://wa.me/2341234567890?text=I%20want%20to%20submit%20a%20project" target="_blank">
+      <button class="whatsapp">WhatsApp</button>
+    </a>
+    <a href="https://instagram.com" target="_blank">
+      <button class="instagram">Instagram</button>
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Nexus Artisan | All Rights Reserved</p>
+</footer>
+
+<script>
+// Google Sheets placeholder URL (replace with your own script URL)
+const scriptURL = 'YOUR_GOOGLE_SCRIPT_URL';
+const form = document.getElementById('projectForm');
+const msg = document.getElementById('submitMsg');
+
+form.addEventListener('submit', e=>{
+  e.preventDefault();
+  fetch(scriptURL,{method:'POST', body:new FormData(form)})
+    .then(response=>msg.innerText='Project submitted successfully!')
+    .catch(error=>{
+      // fallback to mailto if Google Sheets not ready
+      window.location.href=`mailto:info@nexusartisan.com?subject=Project Submission&body=Name:${form.name.value}%0APhone:${form.phone.value}%0AEmail:${form.email.value}%0AProject Type:${form.projectType.value}%0ADescription:${form.description.value}`;
+    });
+  form.reset();
+});
+</script>
+
+</body>
+</html>
